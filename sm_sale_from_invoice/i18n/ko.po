@@ -1,0 +1,129 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 18:38+0000\n"
+"PO-Revision-Date: 2026-12-03 18:38+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_sale_from_invoice
+#: model_terms:ir.ui.view,arch_db:sm_sale_from_invoice.view_source_conversion
+msgid "<span class=\"o_stat_text\">Generated Quotation</span>"
+msgstr "<span class=\"o_stat_text\">생성된 견적</span>"
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Choose a customer invoice or vendor bill that is not cancelled."
+msgstr "취소되지 않은 고객 송장 또는 공급업체 청구서를 선택하세요."
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Configure a sales pricelist in the invoice currency first."
+msgstr "먼저 송장 통화로 판매 가격표를 구성하십시오."
+
+#. module: sm_sale_from_invoice
+#: model_terms:ir.ui.view,arch_db:sm_sale_from_invoice.view_source_conversion
+msgid "Create Quotation"
+msgstr "견적서 만들기"
+
+#. module: sm_sale_from_invoice
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_account_move__display_name
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_sale_order__display_name
+msgid "Display Name"
+msgstr "표시명"
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Draft Invoice / Bill"
+msgstr "송장 초안 / 청구서"
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Generated Quotations"
+msgstr "생성된 견적"
+
+#. module: sm_sale_from_invoice
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_account_bank_statement_line__sm_invoice_sale_id
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_account_move__sm_invoice_sale_id
+msgid "Generated Sales Quotation"
+msgstr "생성된 판매 견적"
+
+#. module: sm_sale_from_invoice
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_account_move__id
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_sale_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_sale_from_invoice
+#: model:ir.model,name:sm_sale_from_invoice.model_account_move
+msgid "Journal Entry"
+msgstr "전표 입력"
+
+#. module: sm_sale_from_invoice
+#: model:ir.model,name:sm_sale_from_invoice.model_sale_order
+msgid "Sales Order"
+msgstr "판매 주문"
+
+#. module: sm_sale_from_invoice
+#: model:ir.module.module,shortdesc:base.module_sm_sale_from_invoice
+msgid "Sales Quotation from Invoice or Bill"
+msgstr "송장 또는 청구서의 판매 견적"
+
+#. module: sm_sale_from_invoice
+#: model:ir.module.module,summary:base.module_sm_sale_from_invoice
+msgid "Sales Quotation from Invoice or Bill with linked source documents"
+msgstr "소스 문서가 연결된 송장 또는 청구서의 판매 견적"
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Select a customer or vendor first."
+msgstr "고객이나 공급업체를 먼저 선택하세요."
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Select an invoice from your allowed companies."
+msgstr "허용된 회사에서 송장을 선택하세요."
+
+#. module: sm_sale_from_invoice
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_sale_order__sm_invoice_source_count
+msgid "Source Invoice / Bill Count"
+msgstr "소스 송장/청구서 수"
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_sale_order__sm_invoice_source_ids
+#: model_terms:ir.ui.view,arch_db:sm_sale_from_invoice.view_target_conversion
+msgid "Source Invoices / Bills"
+msgstr "소스 송장/청구서"
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Use invoice product lines with positive quantities."
+msgstr "양수 수량의 송장 제품 라인을 사용하십시오."
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "You need Sales access to create quotations."
+msgstr "견적을 생성하려면 영업 액세스 권한이 필요합니다."
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "id"
+msgstr "ID"

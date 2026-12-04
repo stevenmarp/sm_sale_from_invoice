@@ -1,0 +1,131 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-03 18:38+0000\n"
+"PO-Revision-Date: 2026-12-03 18:38+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: \n"
+
+#. module: sm_sale_from_invoice
+#: model_terms:ir.ui.view,arch_db:sm_sale_from_invoice.view_source_conversion
+msgid "<span class=\"o_stat_text\">Generated Quotation</span>"
+msgstr "<span class=\"o_stat_text\">Wygenerowana wycena</span>"
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Choose a customer invoice or vendor bill that is not cancelled."
+msgstr ""
+"Wybierz fakturę odbiorcy lub rachunek dostawcy, który nie został anulowany."
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Configure a sales pricelist in the invoice currency first."
+msgstr "Najpierw skonfiguruj cennik sprzedaży w walucie faktury."
+
+#. module: sm_sale_from_invoice
+#: model_terms:ir.ui.view,arch_db:sm_sale_from_invoice.view_source_conversion
+msgid "Create Quotation"
+msgstr "Utwórz ofertę"
+
+#. module: sm_sale_from_invoice
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_account_move__display_name
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_sale_order__display_name
+msgid "Display Name"
+msgstr "Nazwa wyświetlana"
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Draft Invoice / Bill"
+msgstr "Projekt faktury/rachunku"
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Generated Quotations"
+msgstr "Wygenerowane wyceny"
+
+#. module: sm_sale_from_invoice
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_account_bank_statement_line__sm_invoice_sale_id
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_account_move__sm_invoice_sale_id
+msgid "Generated Sales Quotation"
+msgstr "Wygenerowana oferta sprzedaży"
+
+#. module: sm_sale_from_invoice
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_account_move__id
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_sale_order__id
+msgid "ID"
+msgstr "ID"
+
+#. module: sm_sale_from_invoice
+#: model:ir.model,name:sm_sale_from_invoice.model_account_move
+msgid "Journal Entry"
+msgstr "Zapis dziennika"
+
+#. module: sm_sale_from_invoice
+#: model:ir.model,name:sm_sale_from_invoice.model_sale_order
+msgid "Sales Order"
+msgstr "Zamówienie sprzedaży"
+
+#. module: sm_sale_from_invoice
+#: model:ir.module.module,shortdesc:base.module_sm_sale_from_invoice
+msgid "Sales Quotation from Invoice or Bill"
+msgstr "Oferta sprzedaży na podstawie faktury lub rachunku"
+
+#. module: sm_sale_from_invoice
+#: model:ir.module.module,summary:base.module_sm_sale_from_invoice
+msgid "Sales Quotation from Invoice or Bill with linked source documents"
+msgstr ""
+"Oferta sprzedaży z faktury lub rachunku z połączonymi dokumentami źródłowymi"
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Select a customer or vendor first."
+msgstr "Najpierw wybierz odbiorcę lub dostawcę."
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Select an invoice from your allowed companies."
+msgstr "Wybierz fakturę od dozwolonych firm."
+
+#. module: sm_sale_from_invoice
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_sale_order__sm_invoice_source_count
+msgid "Source Invoice / Bill Count"
+msgstr "Faktura źródłowa / liczba rachunków"
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+#: model:ir.model.fields,field_description:sm_sale_from_invoice.field_sale_order__sm_invoice_source_ids
+#: model_terms:ir.ui.view,arch_db:sm_sale_from_invoice.view_target_conversion
+msgid "Source Invoices / Bills"
+msgstr "Źródła faktur/rachunków"
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "Use invoice product lines with positive quantities."
+msgstr "Użyj linii produktów na fakturze z ilościami dodatnimi."
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "You need Sales access to create quotations."
+msgstr "Aby tworzyć oferty, potrzebujesz dostępu do działu sprzedaży."
+
+#. module: sm_sale_from_invoice
+#. odoo-python
+#: code:addons/sm_sale_from_invoice/models/conversion.py:0
+msgid "id"
+msgstr "id"
